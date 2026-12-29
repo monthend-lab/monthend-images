@@ -1,0 +1,131 @@
+# 蝦皮短影音 前置包 2026-12-29（5 支）
+
+照肥咖《蝦皮短影音製作 SOP》做的前置。已完成：選品、八點檔劇本、三句文案、字幕檔、每段生成提示。
+**未完成**：AI 影片生成（額度 12/29 用完）、ElevenLabs 配音、Mixkit 配樂、組裝、驗證。這幾步要在肥咖那邊的環境做（金鑰、生成工具、assemble.sh 都在那）。
+
+## 用前必做
+- 每個商品頁實開確認有貨、連結落點正確（這邊雲端打不開蝦皮，沒實測）。
+- 7 天內用過的商品／配樂請對照肥咖近幾天 README；已避開 12/28 的膠囊咖啡機、升降桌，和她掛過的 KINYO 暖杯墊。
+- 分潤率沒查證，交件不寫。
+- 角色：同一位女生（約 35 歲、肩長直黑髮、米色針織毛衣、台北租屋）貫穿 5 支，配角是婆婆／媽媽／老公。
+
+## 配音
+Bella（hpp4J3VqNfWAUOO0d1Us）＋ eleven_v3，一次一句，存 vo/line1–3.mp3，每句要塞進 5 秒。
+
+## 1. 【蝦皮直營】韓國甲珍 恆溫電熱毯 單／雙人
+- 連結：https://s.shopee.tw/3B9T9FIUJ2
+- 選品理由：寒流＋怕冷，30–60 歲剛需；4.9 分
+- 三句（字幕＝配音）：
+  1. 婆婆罵我開暖氣 很浪費電
+  2. 電熱毯一鋪 整晚暖到天亮
+  3. 隔天婆婆 把我的電熱毯抱走了
+- 配樂方向：輕快搞笑、帶點溫馨（冬天感）（5 支各挑不同首，也不要跟 12/28 同首）
+- 檔案：01-heated-blanket/ 內有 prompts.txt、subtitles.ass、caption.txt、link.txt
+
+## 2. 第六代肩頸按摩器 仿真人揉捏 恆溫熱敷
+- 連結：https://s.shopee.tw/W8jeZNvVX
+- 選品理由：肩頸痠痛＋送爸媽，4.9 分、兩年保固
+- 三句（字幕＝配音）：
+  1. 老公笑我花錢買按摩 浪費
+  2. 掛上肩膀 揉捏加熱 超放鬆
+  3. 結果他天天搶著用 不還我
+- 配樂方向：俏皮、節奏感強（5 支各挑不同首，也不要跟 12/28 同首）
+- 檔案：02-neck-massager/ 內有 prompts.txt、subtitles.ass、caption.txt、link.txt
+
+## 3. 崔德 BSMI 摺疊乾衣機（烘衣機）
+- 連結：https://s.shopee.tw/LpJSGOYqU
+- 選品理由：台北冬天下雨衣服晾不乾，月銷 390、4.9 分
+- 三句（字幕＝配音）：
+  1. 媽媽唸我衣服晾三天還沒乾
+  2. 摺疊乾衣機一開 隔天就乾了
+  3. 媽媽把全家的衣服都拿來烘
+- 配樂方向：輕鬆明亮、雨天轉晴感（5 支各挑不同首，也不要跟 12/28 同首）
+- 檔案：03-clothes-dryer/ 內有 prompts.txt、subtitles.ass、caption.txt、link.txt
+
+## 4. 陶瓷電暖器 暖風機 傾倒斷電 附遙控
+- 連結：https://s.shopee.tw/AAJFAKn7tQ
+- 選品理由：寒流、租屋沒暖氣；4.9 分、月銷 600+
+- 三句（字幕＝配音）：
+  1. 老公說電暖器很耗電 不准買
+  2. 腳邊一開 三秒就暖起來
+  3. 現在他黏在電暖器前面 不走了
+- 配樂方向：溫暖、慵懶搞笑（5 支各挑不同首，也不要跟 12/28 同首）
+- 檔案：04-ceramic-heater/ 內有 prompts.txt、subtitles.ass、caption.txt、link.txt
+
+## 5. 【蝦皮直營】驅塵氏 伸縮萬用地板黏塵滾輪
+- 連結：https://s.shopee.tw/BVtOdI5zB
+- 選品理由：她自用（真的買過），掉頭髮是全年齡痛點；客串婆婆來訪梗
+- 三句（字幕＝配音）：
+  1. 婆婆一來 一直嫌地板有頭髮
+  2. 伸縮滾輪一推 頭髮全黏走
+  3. 婆婆走之前 偷偷問我在哪買
+- 配樂方向：輕快、乾淨俐落（5 支各挑不同首，也不要跟 12/28 同首）
+- 檔案：05-lint-roller/ 內有 prompts.txt、subtitles.ass、caption.txt、link.txt
+
+# 附錄：每段生成提示
+
+## 01-heated-blanket/
+clip1.mp4 (5s): Living room at night. Mother-in-law in her 60s, short permed grey hair, points at the wall heater and scolds the woman angrily, exaggerated drama face; woman shivers in a blanket. Slow push-in.
+Same character in all 3 clips: Taiwanese woman about 35, shoulder-length straight black hair, beige knit sweater, small Taipei apartment, warm indoor light, vertical 9:16, photorealistic, no text, no subtitles.
+
+clip2.mp4 (5s): Bedroom. Close-up: woman spreads a beige electric heated blanket on the bed, turns the controller dial, lies down and smiles in relief. Close-up of the controller.
+Same character in all 3 clips: Taiwanese woman about 35, shoulder-length straight black hair, beige knit sweater, small Taipei apartment, warm indoor light, vertical 9:16, photorealistic, no text, no subtitles.
+
+clip3.mp4 (5s): Next morning. Mother-in-law happily hugs the folded electric blanket and walks off; woman stands in the doorway, shocked and speechless. Comedic.
+Same character in all 3 clips: Taiwanese woman about 35, shoulder-length straight black hair, beige knit sweater, small Taipei apartment, warm indoor light, vertical 9:16, photorealistic, no text, no subtitles.
+
+## 02-neck-massager/
+clip1.mp4 (5s): Living room sofa. Husband about 38, short black hair, grey hoodie, laughs and mocks the woman as she opens a delivery box, rolling his eyes. Woman rubs her stiff neck.
+Same character in all 3 clips: Taiwanese woman about 35, shoulder-length straight black hair, beige knit sweater, small Taipei apartment, warm indoor light, vertical 9:16, photorealistic, no text, no subtitles.
+
+clip2.mp4 (5s): Close-up: woman wears a U-shaped neck and shoulder massager on her shoulders, kneading nodes move, she closes her eyes blissfully. Slow push-in.
+Same character in all 3 clips: Taiwanese woman about 35, shoulder-length straight black hair, beige knit sweater, small Taipei apartment, warm indoor light, vertical 9:16, photorealistic, no text, no subtitles.
+
+clip3.mp4 (5s): Husband sits on the sofa wearing the massager, eyes closed and blissful, holds out a hand to block the woman reaching for it. Woman glares, arms crossed. Comedic.
+Same character in all 3 clips: Taiwanese woman about 35, shoulder-length straight black hair, beige knit sweater, small Taipei apartment, warm indoor light, vertical 9:16, photorealistic, no text, no subtitles.
+
+## 03-clothes-dryer/
+clip1.mp4 (5s): Rainy window, damp laundry hanging indoors. Mother in her 60s, short black hair, apron, touches a wet shirt and nags the woman loudly, exaggerated frustration.
+Same character in all 3 clips: Taiwanese woman about 35, shoulder-length straight black hair, beige knit sweater, small Taipei apartment, warm indoor light, vertical 9:16, photorealistic, no text, no subtitles.
+
+clip2.mp4 (5s): Close-up: woman unfolds a portable fabric clothes dryer, hangs shirts inside, zips it and presses the button; warm air puffs the cover. Then she pulls out a dry fluffy shirt.
+Same character in all 3 clips: Taiwanese woman about 35, shoulder-length straight black hair, beige knit sweater, small Taipei apartment, warm indoor light, vertical 9:16, photorealistic, no text, no subtitles.
+
+clip3.mp4 (5s): Mother carries a huge pile of the whole family's clothes and stuffs them into the dryer excitedly; woman watches, stunned. Comedic.
+Same character in all 3 clips: Taiwanese woman about 35, shoulder-length straight black hair, beige knit sweater, small Taipei apartment, warm indoor light, vertical 9:16, photorealistic, no text, no subtitles.
+
+## 04-ceramic-heater/
+clip1.mp4 (5s): Living room, cold evening. Husband about 38, short black hair, grey hoodie, crosses arms and shakes his head firmly at the woman holding a phone showing a heater; she shivers.
+Same character in all 3 clips: Taiwanese woman about 35, shoulder-length straight black hair, beige knit sweater, small Taipei apartment, warm indoor light, vertical 9:16, photorealistic, no text, no subtitles.
+
+clip2.mp4 (5s): Close-up: small white ceramic heater by the woman's feet, she presses the remote, orange glow and warm air, her toes relax, she smiles.
+Same character in all 3 clips: Taiwanese woman about 35, shoulder-length straight black hair, beige knit sweater, small Taipei apartment, warm indoor light, vertical 9:16, photorealistic, no text, no subtitles.
+
+clip3.mp4 (5s): Husband lies curled on the floor right in front of the heater wrapped in a blanket, refusing to move; woman stands over him, exasperated. Comedic.
+Same character in all 3 clips: Taiwanese woman about 35, shoulder-length straight black hair, beige knit sweater, small Taipei apartment, warm indoor light, vertical 9:16, photorealistic, no text, no subtitles.
+
+## 05-lint-roller/
+clip1.mp4 (5s): Apartment entrance. Mother-in-law in her 60s, short permed grey hair, crouches, picks a long hair off the wooden floor and holds it up disapprovingly, exaggerated disgust; woman looks embarrassed.
+Same character in all 3 clips: Taiwanese woman about 35, shoulder-length straight black hair, beige knit sweater, small Taipei apartment, warm indoor light, vertical 9:16, photorealistic, no text, no subtitles.
+
+clip2.mp4 (5s): Close-up: woman rolls a long-handled telescopic sticky lint roller across the floor; hair and dust stick to the sheet, she peels off the dirty sheet. Satisfying close-up.
+Same character in all 3 clips: Taiwanese woman about 35, shoulder-length straight black hair, beige knit sweater, small Taipei apartment, warm indoor light, vertical 9:16, photorealistic, no text, no subtitles.
+
+clip3.mp4 (5s): At the door with her coat on, mother-in-law leans in and whispers to the woman, pointing at the roller, curious and a bit sheepish; woman grins smugly. Comedic.
+Same character in all 3 clips: Taiwanese woman about 35, shoulder-length straight black hair, beige knit sweater, small Taipei apartment, warm indoor light, vertical 9:16, photorealistic, no text, no subtitles.
+
+# 附錄：subtitles.ass（以第 1 支為例，其他支只換三句）
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Serif CJK TC,72,&H00FFFFFF,&H000000FF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,2,2,60,60,320,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:05.00,Default,,0,0,0,,婆婆罵我開暖氣 很浪費電
+Dialogue: 0,0:00:05.00,0:00:10.00,Default,,0,0,0,,電熱毯一鋪 整晚暖到天亮
+Dialogue: 0,0:00:10.00,0:00:15.00,Default,,0,0,0,,隔天婆婆 把我的電熱毯抱走了
